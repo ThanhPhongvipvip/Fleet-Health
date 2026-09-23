@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s http://localhost:5173/src/main.tsx -o /tmp/main-transformed.js -w \"HTTP %{http_code}\\\\n\")"
+    ]
+  }
+}
